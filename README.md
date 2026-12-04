@@ -12,6 +12,7 @@
 <p align="center">
   <a href="https://community.obsidian.md/plugins/modular-diary"><b>Install in Obsidian</b></a> ·
   <a href="https://modular-diary.yytyyf.com/en/">Website</a> ·
+  <a href="https://discord.gg/mSJ4n5mdBM">Discord support</a> ·
   <a href="#中文">中文说明 ↓</a>
 </p>
 
