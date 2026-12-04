@@ -2,6 +2,7 @@ export type ModularDiaryLocale = "zh" | "en"
 
 const messages = {
   zh: {
+    discordCommunity: "Discord 社区",
     insertTimelineBlock: "插入 Modular Diary 时间轴块",
     insertTimeline: "插入 Modular Diary",
     addChecklist: "添加清单",
@@ -732,6 +733,7 @@ const messages = {
     sourceChanged: "时间轴源码已变化，无法安全写入；请重试",
   },
   en: {
+    discordCommunity: "Discord community",
     insertTimelineBlock: "Insert Modular Diary timeline block",
     insertTimeline: "Insert Modular Diary",
     addChecklist: "Add checklist",

@@ -1,3 +1,7 @@
+# 0.3.2 — Discord support
+
+Open the product’s Discord community from the plugin settings.
+
 # 0.3.1 — Ready for the community directory
 
 Fixes what the Obsidian community directory's automated review blocked in 0.3.0. Nothing changes in your notes.
