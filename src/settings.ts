@@ -161,7 +161,10 @@ export class ModularDiarySettingTab extends PluginSettingTab {
     containerEl.addClass("modular-diary-focused-settings")
     containerEl.addClass("modular-diary-settings-tab")
 
-    containerEl.createEl("p").createEl("a", { text: tr("discordCommunity"), href: "https://discord.gg/mSJ4n5mdBM" })
+    const communities = containerEl.createEl("p")
+    communities.createEl("a", { text: tr("discordCommunity"), href: "https://discord.gg/mSJ4n5mdBM" })
+    communities.appendText(" · ")
+    communities.createEl("a", { text: "Telegram", href: "https://t.me/+UdicGmk87EhlZjll" })
 
     const timelineSection = containerEl.createDiv({ cls: "modular-diary-settings-section" })
     timelineSection.dataset.settingsSection = "timeline"
